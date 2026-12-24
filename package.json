@@ -60,7 +60,7 @@
     "@smithy/url-parser": "^4.5.2",
     "ajv": "^8.18.0",
     "axios": "^1.20.0",
-    "bullmq": "^6.3.17",
+    "bullmq": "^6.7.16",
     "cache-manager": "^7.2.9",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.15.1",
