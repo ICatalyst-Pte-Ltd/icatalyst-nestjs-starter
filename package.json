@@ -74,7 +74,7 @@
     "keyv": "^6.1.0",
     "nodemailer": "^10.1.7",
     "passport-jwt": "^4.0.1",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.1",
     "redis": "^6.3.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
